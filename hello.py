@@ -1,8 +1,2 @@
 print('Hello World')
 print('My name is Keng')
-print('Hello World')
-print('My name is Keng')
-print('Hello World')
-print('My name is Keng')
-print('Hello World')
-print('My name is Keng')
